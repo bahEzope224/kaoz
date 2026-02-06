@@ -16,3 +16,16 @@ stateDiagram-v2
 
     FINISHED --> FEEDBACK : generate_feedback
     FEEDBACK --> [*]
+
+    
+| État             | Responsabilité                  |
+| ---------------- | ------------------------------- |
+| CREATED          | session créée, données stockées |
+| BRIEFING         | immersion + règles              |
+| QUESTION_ASKED   | IA parle                        |
+| ANSWER_RECORDING | user parle                      |
+| ANALYZING        | STT + LLM                       |
+| FOLLOW_UP        | correction / relance            |
+| NEXT_QUESTION    | progression                     |
+| FINISHED         | clôture                         |
+| FEEDBACK         | valeur principale               |
